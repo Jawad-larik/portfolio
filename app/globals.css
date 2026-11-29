@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root, .dark-scope { --bg: 5 16 31; --bg2: 11 27 51; --card: 12 30 58; --line: 27 51 88; --fg: 244 247 251; --mut: 167 180 200; --acc: 242 92 5; color-scheme: dark; }
+:root { --line: 27 51 88; }
+.dark-scope { --line: 27 51 88; }
+:root.light { --bg: 246 248 252; --bg2: 234 240 248; --card: 255 255 255; --line: 213 222 235; --fg: 11 27 51; --mut: 81 98 124; --acc: 194 65 0; color-scheme: light; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { @apply bg-bg text-fg font-sans antialiased; }
+:focus-visible { outline: 2px solid rgb(var(--acc)); outline-offset: 3px; }
+.btn { @apply inline-flex items-center gap-2 rounded-xl border-2 border-acc px-6 py-3 text-sm font-semibold transition-colors; }
+.btn-solid { @apply bg-acc text-white hover:brightness-110; }
+.btn-line { @apply border-fg/40 text-fg hover:border-acc; }
+.hero-img {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 18%), linear-gradient(to bottom, #000 82%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 18%), linear-gradient(to bottom, #000 82%, transparent);
+  mask-composite: intersect;
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
