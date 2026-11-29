@@ -9,13 +9,13 @@ export const site = {
     "Portfolio of Muhammad Jawad Larik, a BSIT student and Python & AI developer building practical software, automation systems and data-driven applications.",
   intro:
     "I build practical software, automation systems, and data-driven applications. Passionate about Python, AI, web development, and creating solutions that make a real impact.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://code-to-learn.tech",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://jawadlarik-portfolio.vercel.app/",
   email: "jawadlarik.work@gmail.com",
   resume: "/resume.pdf", // put your PDF at public/resume.pdf
   social: {
     github: "https://github.com/Jawad-larik",
     linkedin: "https://www.linkedin.com/in/jawad-larik01",
-    website: "https://code-to-learn.tech",
+    website: "https://jawadlarik-portfolio.vercel.app/",
     x: "", // add your X profile URL to show the icon
   },
   highlights: [
