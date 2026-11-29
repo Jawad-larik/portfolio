@@ -9,7 +9,7 @@ export const site = {
     "Portfolio of Muhammad Jawad Larik, a BSIT student and Python & AI developer building practical software, automation systems and data-driven applications.",
   intro:
     "I build practical software, automation systems, and data-driven applications. Passionate about Python, AI, web development, and creating solutions that make a real impact.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://jawadlarik.vercel.app",
+  url: "https://jawadlarik.vercel.app",
   email: "jawadlarik.work@gmail.com",
   resume: "/resume.pdf", // put your PDF at public/resume.pdf
   social: {
