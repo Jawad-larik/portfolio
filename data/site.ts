@@ -9,6 +9,17 @@ export const site = {
     "Portfolio of Muhammad Jawad Larik, a BSIT student and Python & AI developer building practical software, automation systems and data-driven applications.",
   intro:
     "I build practical software, automation systems, and data-driven applications. Passionate about Python, AI, web development, and creating solutions that make a real impact.",
+  status: "Open to internships & freelance work",
+  orgs: [
+    "Technify Institute",
+    "Gexton Education",
+    "University of Sindh",
+    "Fitness Academy PVT Ltd",
+    "MUET",
+    "PAFLA",
+    "IBA Sukkur",
+    "SkillUP",
+  ],
   url: "https://jawadlarik.vercel.app",
   email: "jawadlarik.work@gmail.com",
   resume: "/resume.pdf", // put your PDF at public/resume.pdf

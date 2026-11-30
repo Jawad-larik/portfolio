@@ -2,6 +2,10 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Caveat } from "next/font/google";
 import "./globals.css";
 import { site } from "@/data/site";
+import LoadingScreen from "@/components/LoadingScreen";
+import ScrollProgress from "@/components/ScrollProgress";
+import ParticleCanvas from "@/components/ParticleCanvas";
+import CustomCursor from "@/components/CustomCursor";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const hand = Caveat({ subsets: ["latin"], variable: "--font-hand", display: "swap" });
@@ -23,14 +27,22 @@ const person = {
   sameAs: [site.social.github, site.social.linkedin, site.social.x].filter(Boolean),
 };
 
+const initScript = `try{var d=document.documentElement;if(localStorage.getItem('theme')==='light')d.classList.add('light');if(sessionStorage.getItem('jl_loaded')==='1'||window.matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('loader-done')}catch(e){}`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${inter.variable} ${hand.variable}`} suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: `try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light')}catch(e){}` }} />
+        <script dangerouslySetInnerHTML={{ __html: initScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }} />
       </head>
-      <body>{children}</body>
+      <body>
+        <LoadingScreen />
+        <ScrollProgress />
+        <ParticleCanvas />
+        <CustomCursor />
+        {children}
+      </body>
     </html>
   );
 }

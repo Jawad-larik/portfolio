@@ -31,7 +31,7 @@ export default function ContactForm() {
       <label className="sr-only" htmlFor="message">Message</label>
       <textarea id="message" name="message" required minLength={10} maxLength={2000} rows={5} placeholder="How can I help?" className={field} />
       <input name="website" tabIndex={-1} autoComplete="off" aria-hidden className="absolute -left-[9999px]" />
-      <button disabled={busy} className="btn btn-solid justify-center disabled:opacity-60">{busy ? "Sending…" : "Send message"}</button>
+      <button disabled={busy} className={`btn btn-solid justify-center disabled:opacity-60 ${busy ? "" : "send-btn-pulse"}`}>{busy ? "Sending…" : "Send message"}</button>
       <p role="status" aria-live="polite" className={`min-h-5 text-sm ${state?.ok ? "text-green-500" : "text-red-400"}`}>{state?.msg}</p>
     </form>
   );

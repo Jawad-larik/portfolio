@@ -1,5 +1,6 @@
 import { Download } from "lucide-react";
 import ThemeToggle from "./ThemeToggle";
+import NavLinks from "./NavLinks";
 import { site } from "@/data/site";
 
 const links = ["Home", "About", "Projects", "Skills", "Experience", "Education", "Certifications", "Contact"];
@@ -13,9 +14,7 @@ export default function Header() {
           <span className="text-2xl font-bold tracking-tighter text-acc" aria-hidden>JL</span>
           <span className="hidden sm:inline">{site.name}</span>
         </a>
-        <nav aria-label="Primary" className="ml-auto hidden gap-6 text-sm text-mut lg:flex">
-          {links.map((l) => <a key={l} href={href(l)} className="border-b-2 border-transparent py-1 hover:border-acc hover:text-fg">{l}</a>)}
-        </nav>
+        <NavLinks links={links} />
         <div className="ml-auto flex items-center gap-2 lg:ml-0">
           <ThemeToggle />
           <a href={site.resume} download className="btn border-acc px-4 py-2 text-acc hover:bg-acc hover:text-white"><Download size={16} />Resume</a>
